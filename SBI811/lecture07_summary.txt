@@ -1,2 +1,3 @@
 Sequence summary
 Number of records: 5
+Processing completed.
