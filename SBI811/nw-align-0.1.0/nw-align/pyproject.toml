@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bioinfoclassroom"
+version = "0.1.1"
+description = "Educational bioinformatics and computational biology tools for students and researchers"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Clabe Wekesa"}]
+dependencies = ["numpy", "pandas", "ipython", "jinja2"]
+keywords = ["bioinformatics", "sequence alignment", "needleman-wunsch", "education"]
+classifiers = ["Programming Language :: Python :: 3", "Intended Audience :: Education", "Topic :: Scientific/Engineering :: Bio-Informatics", "Operating System :: OS Independent"]
+
+[tool.setuptools.packages.find]
+include = ["bioinfoclassroom*"]

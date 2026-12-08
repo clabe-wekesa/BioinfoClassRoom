@@ -1,0 +1,25 @@
+NW-ALIGN 0.1.0 — Installation and publishing
+
+1. Extract the ZIP and open a terminal in the bioinfoclassroom folder.
+2. Create and activate a virtual environment:
+   python3 -m venv .venv
+   source .venv/bin/activate
+3. Install and test:
+   python -m pip install --upgrade pip
+   python -m pip install -e .
+   python -m unittest discover -s tests -v
+   python example.py
+4. Build and validate:
+   python -m pip install build twine
+   python -m build
+   python -m twine check dist/*
+5. Before publication, confirm that bioinfoclassroom is available on PyPI,
+   review author metadata, and choose a license if desired.
+   Create a PyPI account and API token; do not share or commit the token.
+   python -m twine upload dist/*
+   When prompted, use __token__ as username and the API token as password.
+6. After successful publication, students can run:
+   pip install bioinfoclassroom
+   In Jupyter, use: %pip install bioinfoclassroom
+
+The package name has not been reserved and publication is not included.
